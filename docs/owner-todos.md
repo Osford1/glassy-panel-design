@@ -1,6 +1,6 @@
 # Owner TODOs
 
-Open decisions and assets that need Chen Bin's input. Each line says what is
+Open decisions and assets that need Teo Yu Dong's input. Each line says what is
 needed, why, and where it lands.
 
 - **Two screenshots to take by hand.** `docs/img/glacier-dark-card-over-bloom.png`
@@ -15,8 +15,8 @@ needed, why, and where it lands.
   `docs/spec.md`; if you approve the name, both files change. (Your
   `hermes-desktop-plugins` repo going public is why it came up.)
 - **Copyright line.** Confirm the exact legal name and year for `LICENSE`, which
-  currently reads `Copyright (c) 2026 Chen Bin`. It is legal text, so the name
-  form was not guessed.
+  currently reads `Copyright (c) 2026 Teo Yu Dong`. It is legal text, so the name
+  form was not guessed. **Resolved 2026-12-05: the owner confirmed the name is Teo Yu Dong.**
 - **Version disclosure.** Confirm that publishing "v0.3.1, 320/420 px, measured
   in Edge/Chrome" is acceptable. It reveals a version number and form factor of a
   private build. `docs/provenance.md` and `docs/spec.md` state it today.
